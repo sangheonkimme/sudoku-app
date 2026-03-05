@@ -1,0 +1,152 @@
+{
+  "@@locale": "en",
+  "appTitle": "SUDOKU",
+  "@appTitle": {
+    "description": "App title displayed on home screen"
+  },
+  "newGame": "New Game",
+  "@newGame": {
+    "description": "Button to start a new game"
+  },
+  "continueGame": "Continue",
+  "@continueGame": {
+    "description": "Button to continue a saved game"
+  },
+  "records": "Records",
+  "@records": {
+    "description": "Button to view game records"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Button to open settings"
+  },
+  "selectDifficulty": "Select Difficulty",
+  "@selectDifficulty": {
+    "description": "Title for difficulty selection screen"
+  },
+  "easy": "Easy",
+  "@easy": {
+    "description": "Easy difficulty level"
+  },
+  "medium": "Medium",
+  "@medium": {
+    "description": "Medium difficulty level"
+  },
+  "hard": "Hard",
+  "@hard": {
+    "description": "Hard difficulty level"
+  },
+  "expert": "Expert",
+  "@expert": {
+    "description": "Expert difficulty level"
+  },
+  "blanksRange": "Blanks {min}-{max}",
+  "@blanksRange": {
+    "description": "Range of blank cells for difficulty",
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "time": "Time",
+  "@time": {
+    "description": "Timer label"
+  },
+  "difficulty": "Difficulty",
+  "@difficulty": {
+    "description": "Difficulty label"
+  },
+  "memo": "Memo",
+  "@memo": {
+    "description": "Memo mode toggle"
+  },
+  "undo": "Undo",
+  "@undo": {
+    "description": "Undo button"
+  },
+  "erase": "Erase",
+  "@erase": {
+    "description": "Erase button"
+  },
+  "hint": "Hint",
+  "@hint": {
+    "description": "Hint button"
+  },
+  "hintCount": "Hint ({count})",
+  "@hintCount": {
+    "description": "Hint button with remaining count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "congratulations": "Congratulations!",
+  "@congratulations": {
+    "description": "Game clear celebration title"
+  },
+  "timeSpent": "Time Spent",
+  "@timeSpent": {
+    "description": "Label for time spent"
+  },
+  "hintsUsed": "Hints Used",
+  "@hintsUsed": {
+    "description": "Label for hints used count"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home button"
+  },
+  "totalGames": "Total Games",
+  "@totalGames": {
+    "description": "Total games played label"
+  },
+  "totalClears": "Total Clears",
+  "@totalClears": {
+    "description": "Total games cleared label"
+  },
+  "noRecord": "--:--",
+  "@noRecord": {
+    "description": "No record placeholder"
+  },
+  "errorHighlight": "Error Highlight",
+  "@errorHighlight": {
+    "description": "Setting for error highlighting"
+  },
+  "sameNumberHighlight": "Same Number Highlight",
+  "@sameNumberHighlight": {
+    "description": "Setting for same number highlighting"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Setting for dark mode"
+  },
+  "sound": "Sound",
+  "@sound": {
+    "description": "Setting for sound"
+  },
+  "vibration": "Vibration",
+  "@vibration": {
+    "description": "Setting for vibration"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  "back": "Back",
+  "@back": {
+    "description": "Back button"
+  },
+  "noFreeHints": "No free hints left. Rewarded ad flow is placeholder in this MVP.",
+  "@noFreeHints": {
+    "description": "Message when no hints remaining"
+  },
+  "bannerAd": "Banner Ad 320x50",
+  "@bannerAd": {
+    "description": "Banner ad placeholder"
+  }
+}
